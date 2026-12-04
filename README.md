@@ -47,14 +47,16 @@ The interface is available in **English** (default) and **Russian**, and in two 
 
 ### Interface styles
 
-**Kids** (default) is made for young children: big cards (3½ per row), bright accents, a glowing focus, emoji on idea chips, a pulsing microphone.
+Both styles follow the look of the YouTube TV app, so the switch changes density rather than the design language: a black canvas, neutral grey surfaces, a white focus ring and the YouTube red only as an accent.
 
-**6+** is for older children who find that too babyish. It looks closer to a regular streaming app: neutral greys instead of colour, smaller and denser cards (4½ per row, 5 per row in grids), a thin white focus outline without glow, no emoji decorations or animations, smaller type and buttons, no on-screen remote hints in the player. Switch it in the parent settings on the TV or the phone ("Interface style").
+**Kids** (default) is the roomier one: five cards per row (144 dp), titles at 15 px, large hit areas for a small hand on the remote.
+
+**6+** is the same language, only denser: six columns in grids (five and a peek in rows, 132 dp cards), smaller type and buttons, an 8 dp corner radius and no on-screen remote hints in the player. Switch it in the parent settings on the TV or the phone ("Interface style").
 
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/home-6plus.png" alt="6+ — Home"><br><sub>6+ — Home</sub></td>
-<td width="50%"><img src="docs/screenshots/results-6plus.png" alt="6+ — Search results (5 per row)"><br><sub>6+ — Search results (5 per row)</sub></td>
+<td width="50%"><img src="docs/screenshots/results-6plus.png" alt="6+ — Search results (6 per row)"><br><sub>6+ — Search results (6 per row)</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/screenshots/up-next-6plus.png" alt="6+ — Up next while watching"><br><sub>6+ — Up next while watching</sub></td>
@@ -170,8 +172,8 @@ The TV interface follows the Android TV and Fire TV design guidelines:
 - 960×540 dp canvas, 48 dp side / 27 dp top-bottom safe area;
 - a persistent side menu instead of a top bar that scrolls away; Back from content returns to the menu;
 - one axis per purpose: up/down moves between rows, left/right moves within a row; each row remembers its last focused item;
-- a clear focus state visible from across the room (scale, outline and glow) and short "pressed" feedback;
-- a dark, low-glare palette with bright colour reserved for focus;
+- a clear focus state visible from across the room (a white ring and a slight scale) and short "pressed" feedback;
+- a black canvas with neutral grey surfaces, the brand red kept as an accent (logo, progress, update dot);
 - icons and pictures alongside text, voice and one-press chips instead of typing — the main users can't read well yet;
 - skeleton placeholders while loading and friendly empty states.
 - **Icons** are all [Material Symbols](https://fonts.google.com/icons) (Rounded, Apache License 2.0) from a single sprite; no emoji or text arrows are used as icons, so they render the same on every TV box.
